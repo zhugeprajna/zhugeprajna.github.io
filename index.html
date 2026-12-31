@@ -1,62 +1,83 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
     <title>Prajna Zhuge's Home Page</title>
+    <script src="./assets/main.js"></script>
+    <link rel="stylesheet" href="./assets/main.css">
 </head>
 <body>
 
-    <h1>About Me</h1>
+    <main>
+        <header class="site-header">
+            <h1 class="site-name">Prajna Zhuge</h1>
+            <button class="theme-toggle" id="theme-toggle" type="button">Dark</button>
+        </header>
 
-    <p>SChinese L10N for <a href="https://lichess.org/" target="_blank">Lichess</a>, <a href="https://chesstempo.com/" target="_blank">ChessTempo</a>, and <a href="https://proton.me/" target="_blank">Proton</a>.</p>
+        <section class="panel" aria-labelledby="about">
+            <h2 id="about">About Me</h2>
+            <p>SChinese L10N for <a href="https://lichess.org/" target="_blank" rel="noopener">Lichess</a>, <a href="https://chesstempo.com/" target="_blank" rel="noopener">ChessTempo</a>, and <a href="https://proton.me/" target="_blank" rel="noopener">Proton</a>.</p>
 
-    <p>Other Projects:</p>
-    <ul>
-        <li>En Croissant: <a href="https://github.com/franciscoBSalgueiro/en-croissant" target="_blank">https://github.com/franciscoBSalgueiro/en-croissant</a></li>
-        <li>Lucas Chess: <a href="https://github.com/lukasmonk/lucaschessR6" target="_blank">https://github.com/lukasmonk/lucaschessR6</a></li>
-        <li>LiChess Tools: <a href="https://github.com/Siderite/lichessTools" target="_blank">https://github.com/Siderite/lichessTools</a></li>
-        <li>Scid vs. PC: <a href="https://sourceforge.net/projects/scidvspc/" target="_blank">https://sourceforge.net/projects/scidvspc/</a></li>
-        <li>HIARCS Chess Explorer: <a href="https://www.hiarcs.com/" target="_blank">https://www.hiarcs.com/</a></li>
-    </ul>
+            <details class="drawer">
+                <summary>Other i18n projects</summary>
+                <div class="drawer-body">
+                    <ul>
+                        <li>En Croissant: <a href="https://github.com/franciscoBSalgueiro/en-croissant" target="_blank" rel="noopener">https://github.com/franciscoBSalgueiro/en-croissant</a></li>
+                        <li>Lucas Chess: <a href="https://github.com/lukasmonk/lucaschessR6" target="_blank" rel="noopener">https://github.com/lukasmonk/lucaschessR6</a></li>
+                        <li>LiChess Tools: <a href="https://github.com/Siderite/lichessTools" target="_blank" rel="noopener">https://github.com/Siderite/lichessTools</a></li>
+                        <li>Scid vs. PC: <a href="https://sourceforge.net/projects/scidvspc/" target="_blank" rel="noopener">https://sourceforge.net/projects/scidvspc/</a></li>
+                        <li>HIARCS Chess Explorer: <a href="https://www.hiarcs.com/" target="_blank" rel="noopener">https://www.hiarcs.com/</a></li>
+                    </ul>
+                </div>
+            </details>
+        </section>
 
-    <p>Related contributions:</p>
-    <ul>
-        <li>Certificate: <a href="./Certificate.pdf" target="_blank">Certificate of Proton</a></li>
-        <li>Crowdin: <a href="https://crowdin.com/profile/zhugeprajna" target="_blank">https://crowdin.com/profile/zhugeprajna</a></li>
-    </ul>
+        <section class="panel" aria-labelledby="contributions">
+            <h2 id="contributions">Related Contributions</h2>
+            <ul>
+                <li>Certificate: <a href="./Certificate.pdf" target="_blank" rel="noopener">Certificate of Proton</a></li>
+                <li>Crowdin: <a href="https://crowdin.com/profile/zhugeprajna" target="_blank" rel="noopener">https://crowdin.com/profile/zhugeprajna</a></li>
+            </ul>
+        </section>
 
-    <hr>
+        <section class="panel" aria-labelledby="articles">
+            <h2 id="articles">Articles</h2>
 
-    <h2>Articles</h2>
+            <!--
+                To add an article, copy one entry below (newest first) and edit the date, link, and title.
+                Article pages are based on ./articles/template.html.
+            -->
+            <ul class="post-list">
+                <li>
+                    <time datetime="2026-12-20">2026-12-20</time>
+                    <a href="./articles/template.html">Article I</a>
+                </li>
+                <li>
+                    <time datetime="2026-11-15">2026-11-15</time>
+                    <a href="./articles/template.html">Article II</a>
+                </li>
+                <li>
+                    <time datetime="2026-10-03">2026-10-03</time>
+                    <a href="./articles/template.html">Article III</a>
+                </li>
+            </ul>
+        </section>
 
-    <p>
-        <b>Article I</b><br>
-        Description for <a href="#">Article I</a>.
-    </p>
+        <section class="panel" aria-labelledby="contact">
+            <h2 id="contact">Contact Me</h2>
+            <p>
+                Contact: <a href="https://github.com/zhugeprajna/zhugeprajna.github.io/issues" target="_blank" rel="noopener">GitHub Issues</a><br>
+                GitHub: <a href="https://github.com/zhugeprajna" target="_blank" rel="noopener">github.com/zhugeprajna</a>
+            </p>
+        </section>
 
-    <p>
-        <b>Article II</b><br>
-        Description for Article II.
-    </p>
-
-    <p>
-        <b>Article III</b><br>
-        Description for Article III.
-    </p>
-
-    <hr>
-
-    <p>
-        <b>Contact Me:</b><br>
-        Email: yourname at example dot com<br>
-        GitHub: <a href="https://github.com/zhugeprajna" target="_blank">github.com/zhugeprajna</a>
-    </p>
-
-    <hr>
-
-    <p>
-        <font size="-1">Updated: 2026-09-07 12:00</font>
-    </p>
+        <footer>
+            <p>Updated: 2026-12-31 10:58</p>
+            <p>Design powered by OpenCode · DeepSeek V4.1 Flash</p>
+        </footer>
+    </main>
 
 </body>
 </html>
